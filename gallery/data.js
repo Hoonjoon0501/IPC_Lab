@@ -1,6 +1,21 @@
 // Album order controls display order; the first photo is the cover.
 window.GALLERY_ALBUMS = [
   {
+    "id": "2026-november-sports-day",
+    "year": 2026,
+    "title": "2026년 11월 문화 체육의 날",
+    "photos": [
+      {
+        "src": "photos/2026/2026-november-sports-day/01.webp",
+        "thumb": "photos/2026/2026-november-sports-day/thumbs/01.webp"
+      },
+      {
+        "src": "photos/2026/2026-november-sports-day/02.webp",
+        "thumb": "photos/2026/2026-november-sports-day/thumbs/02.webp"
+      }
+    ]
+  },
+  {
     "id": "2026-ecce-vancouver",
     "year": 2026,
     "title": "2026 ECCE in Vancouver",

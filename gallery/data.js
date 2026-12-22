@@ -1,6 +1,21 @@
 // Album order controls display order; the first photo is the cover.
 window.GALLERY_ALBUMS = [
   {
+    "id": "2026-chaeyoung-moon-ms-defense",
+    "year": 2026,
+    "title": "문채영 석사과정 디펜스🥳",
+    "photos": [
+      {
+        "src": "photos/2026/2026-chaeyoung-moon-ms-defense/01.webp",
+        "thumb": "photos/2026/2026-chaeyoung-moon-ms-defense/thumbs/01.webp"
+      },
+      {
+        "src": "photos/2026/2026-chaeyoung-moon-ms-defense/02.webp",
+        "thumb": "photos/2026/2026-chaeyoung-moon-ms-defense/thumbs/02.webp"
+      }
+    ]
+  },
+  {
     "id": "2026-november-sports-day",
     "year": 2026,
     "title": "2026년 11월 문화 체육의 날",
